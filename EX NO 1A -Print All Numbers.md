@@ -1,6 +1,6 @@
 # EX 1A Print All Numbers
 
-## DATE: 27-07-2026
+## DATE: 07-10-2026
 
 ### Developed By: Swathi S 
 
